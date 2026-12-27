@@ -163,9 +163,23 @@ a { color: inherit; }
 .price__inc { list-style: none; margin: auto 0 0; padding: 14px 0 0; border-top: 1px dashed var(--line); display: grid; gap: 6px; font-size: .9375rem; font-weight: 600; color: var(--navy); }
 .price__inc li { display: flex; align-items: center; gap: 10px; }
 .price__inc li::before { content: ""; width: 16px; height: 16px; flex: none; border-radius: 50%; background: var(--orange) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23142940' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round' d='m6 12.5 4 4 8-9'/%3E%3C/svg%3E") center/10px no-repeat; }
+.price > p.price__note { font-size: .875rem; }
 .note { display: flex; gap: 12px; align-items: flex-start; margin-top: 24px; padding: 18px 20px; background: var(--white); border-left: 4px solid var(--orange); border-radius: var(--radius-sm); font-size: .9688rem; }
 .note .ico { color: var(--navy); margin-top: 2px; }
 .note strong { color: var(--navy); }
+
+/* Seguridad */
+.sec--line { border-bottom: 1px solid var(--line); }
+.safe { display: grid; gap: 16px; }
+.safe__list { list-style: none; padding: 0; margin: 4px 0 0; display: grid; gap: 12px; color: var(--muted); }
+.safe__list li { position: relative; padding-left: 30px; }
+.safe__list li::before { content: ""; position: absolute; left: 0; top: 4px; width: 18px; height: 18px; border-radius: 50%; background: var(--orange) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23142940' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round' d='m6 12.5 4 4 8-9'/%3E%3C/svg%3E") center/11px no-repeat; }
+.safe__list strong { color: var(--navy); }
+.safe__list--short { gap: 8px; margin: 0; font-weight: 600; color: var(--navy); font-size: .9688rem; }
+.safe__list--short li::before { top: 3px; }
+.safe__card .safe__price { margin-top: 6px; padding-top: 14px; border-top: 1px dashed var(--line); color: var(--navy); font-weight: 700; }
+.safe__price small { display: block; font-size: .8125rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.safe__end { margin-top: 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; font-size: 1.0625rem; }
 
 /* Pasos */
 .steps { list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; counter-reset: s; }
@@ -269,6 +283,8 @@ a { color: inherit; }
   .step:not(:last-child)::after { content: ""; position: absolute; top: 50px; right: -21px; width: 22px; height: 2px; background: var(--orange); }
 
   .faq__list { grid-template-columns: 1fr 1fr; gap: 10px 20px; }
+  .faq__ask { grid-column: 1 / -1; }
+  .safe { grid-template-columns: 1fr 1fr; gap: 20px; }
 
   .cta__in { flex-direction: row; justify-content: space-between; text-align: left; gap: 40px; padding-block: 64px; }
   .cta__txt { display: grid; gap: 10px; }
