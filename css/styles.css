@@ -302,3 +302,6 @@ a { color: inherit; }
   .foot__links { justify-content: flex-end; gap: 12px 24px; }
   .foot__copy { grid-column: 1 / -1; }
 }
+
+/* Sprite de íconos: oculto sin estilos en línea (la CSP no los permite) */
+.sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
